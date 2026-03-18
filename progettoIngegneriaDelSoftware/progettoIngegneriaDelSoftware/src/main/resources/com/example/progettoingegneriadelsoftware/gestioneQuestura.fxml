@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="550.0" prefWidth="775.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.progettoingegneriadelsoftware.Controllers.GestioneQuesturaController">
+   <children>
+      <ImageView fitHeight="550.0" fitWidth="850.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@BackgroundImage/sfondoLoginRed.jpg" />
+         </image>
+      </ImageView>
+      <DatePicker fx:id="myDatePicker" layoutX="204.0" layoutY="209.0" onAction="#getText" prefHeight="31.0" prefWidth="178.0" promptText="seleziona la data" />
+      <Button fx:id="confirmButton" layoutX="247.0" layoutY="465.0" mnemonicParsing="false" onAction="#addDisponibilita" text="Conferma" />
+      <Text layoutX="136.0" layoutY="100.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Attivazione disponibilità">
+         <font>
+            <Font name="System Bold Italic" size="25.0" />
+         </font>
+      </Text>
+      <Text layoutX="149.0" layoutY="167.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sede">
+         <font>
+            <Font size="15.0" />
+         </font></Text>
+      <Text layoutX="150.0" layoutY="230.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Data">
+         <font>
+            <Font size="15.0" />
+         </font></Text>
+      <Text layoutX="235.0" layoutY="281.0" strokeType="OUTSIDE" strokeWidth="0.0" text="09:00 -10:00">
+         <font>
+            <Font size="15.0" />
+         </font></Text>
+      <Text layoutX="235.0" layoutY="322.0" strokeType="OUTSIDE" strokeWidth="0.0" text="10:00 -11:00">
+         <font>
+            <Font size="15.0" />
+         </font></Text>
+      <Text fx:id="messageLable" fill="red" layoutX="150.0" layoutY="386.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="194.0" />
+      <Button fx:id="backButton" layoutX="712.0" layoutY="14.0" mnemonicParsing="false" onAction="#passToQuesturaLogin" text="Back">
+         <font>
+            <Font size="15.0" />
+         </font></Button>
+      <Text layoutX="235.0" layoutY="361.0" strokeType="OUTSIDE" strokeWidth="0.0" text="11:00 -12:00">
+         <font>
+            <Font size="15.0" />
+         </font></Text>
+      <Text layoutX="235.0" layoutY="398.0" strokeType="OUTSIDE" strokeWidth="0.0" text="15:00 -16:00">
+         <font>
+            <Font size="15.0" />
+         </font></Text>
+      <Text layoutX="235.0" layoutY="434.0" strokeType="OUTSIDE" strokeWidth="0.0" text="16:00 -17:00" wrappingWidth="81.298828125">
+         <font>
+            <Font size="15.0" />
+         </font></Text>
+      <CheckBox fx:id="slot1" layoutX="342.0" layoutY="266.0" mnemonicParsing="false" />
+      <CheckBox fx:id="slot2" layoutX="342.0" layoutY="308.0" mnemonicParsing="false" />
+      <CheckBox fx:id="slot3" layoutX="342.0" layoutY="347.0" mnemonicParsing="false" />
+      <CheckBox fx:id="slot4" layoutX="342.0" layoutY="383.0" mnemonicParsing="false" />
+      <CheckBox fx:id="slot5" layoutX="342.0" layoutY="419.0" mnemonicParsing="false" />
+      <ComboBox fx:id="sedi" layoutX="204.0" layoutY="146.0" prefHeight="31.0" prefWidth="178.0" promptText="Seleziona la sede" visibleRowCount="3" />
+      <Label fx:id="checkLabel" alignment="CENTER" layoutX="56.0" layoutY="507.0" prefHeight="22.0" prefWidth="466.0" textFill="green">
+         <font>
+            <Font size="15.0" />
+         </font></Label>
+   </children>
+</AnchorPane>

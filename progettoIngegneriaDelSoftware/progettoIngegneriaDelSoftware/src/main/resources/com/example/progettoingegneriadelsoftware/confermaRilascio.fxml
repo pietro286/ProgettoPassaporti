@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="550.0" prefWidth="775.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.progettoingegneriadelsoftware.Controllers.ConfermaRilascioController">
+   <children>
+      <AnchorPane prefHeight="408.0" prefWidth="575.0">
+         <children>
+            <ImageView fitHeight="550.0" fitWidth="850.0" layoutX="7.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@BackgroundImage/sfondoLoginRed.jpg" />
+               </image>
+            </ImageView>
+            <Label layoutX="23.0" layoutY="45.0" text="Prenotazione rilascio avvenuta con successo">
+               <font>
+                  <Font name="System Bold Italic" size="25.0" />
+               </font>
+            </Label>
+            <Label layoutX="74.0" layoutY="176.0" text="Riepilogo:">
+               <font>
+                  <Font name="System Bold Italic" size="25.0" />
+               </font>
+            </Label>
+            <Label fx:id="sedeLabel" alignment="CENTER" layoutX="59.0" layoutY="252.0" prefHeight="22.0" prefWidth="147.0">
+               <font>
+                  <Font size="15.0" />
+               </font></Label>
+            <Label fx:id="dataLabel" alignment="CENTER" layoutX="60.0" layoutY="323.0" prefHeight="22.0" prefWidth="147.0">
+               <font>
+                  <Font size="15.0" />
+               </font></Label>
+            <Label fx:id="oraLabel" alignment="CENTER" layoutX="60.0" layoutY="406.0" prefHeight="22.0" prefWidth="147.0">
+               <font>
+                  <Font size="15.0" />
+               </font></Label>
+            <Button layoutX="699.0" layoutY="14.0" mnemonicParsing="false" onAction="#passToLogin" text="logout">
+               <font>
+                  <Font size="15.0" />
+               </font></Button>
+            <Label layoutX="372.0" layoutY="176.0" text="Documenti:">
+               <font>
+                  <Font name="System Bold Italic" size="25.0" />
+               </font>
+            </Label>
+            <Label layoutX="326.0" layoutY="252.0" prefHeight="22.0" prefWidth="228.0" text="- Modulo di richiesta compilato">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label layoutX="326.0" layoutY="289.0" prefHeight="22.0" prefWidth="228.0" text="- Marca da bollo">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label layoutX="326.0" layoutY="323.0" prefHeight="22.0" prefWidth="278.0" text="- Ricevuta del versamento su C/C postale">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label layoutX="326.0" layoutY="359.0" prefHeight="22.0" prefWidth="262.0" text="- Due fototessere su sfondo bianco">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label layoutX="326.0" layoutY="395.0" prefHeight="22.0" prefWidth="262.0" text="- Passaporto precedente *">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" layoutY="473.0" prefHeight="22.0" prefWidth="602.0" text="Attenzione: i documenti devono essere esibiti al momento del rilascio del nuovo passaporto">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER_RIGHT" layoutY="517.0" prefHeight="18.0" prefWidth="596.0" text="* Da esibire solo in caso di rinnovo" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
